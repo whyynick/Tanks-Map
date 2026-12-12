@@ -11,13 +11,15 @@ html {
 
 .navbar {
     background-color: #141B17;
+    display: flex;
+    align-items: center;
 }
 
 .logoNome {
     display: flex;
     align-items: center;
     font-size: 1rem;
-    gap: 10px;
+    gap: 5px;
     padding-bottom: 1px;
     padding: 5px;
 }
@@ -35,6 +37,29 @@ html {
     border-radius: 10px;
     border: 2px solid #243029;
     color: #EDF2EE;
+}
+
+.navLinks {
+    max-width: 20vh;
+}
+
+.linhas {
+    gap: 1px;
+}
+
+.navLink {
+    background-color: #1D4ED8;
+    border: 1px solid #243029;
+    padding: 0;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 0.85rem;
+    color: #94A399;
+    border-radius: 10px;
+}
+
+.navLink:hover {
+    color: #D49B1A;
 }
 
 main {
