@@ -5,13 +5,18 @@
     font-family: "Titillium Web", sans-serif;
 }
 
+.hidden {
+    display: none;
+}
+
 html {
     background-color: #0C100E;
 }
 
 .navbar {
     background-color: #141B17;
-    display: flex;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
     align-items: center;
 }
 
@@ -39,15 +44,8 @@ html {
     color: #EDF2EE;
 }
 
-.navLinks {
-    max-width: 20vh;
-}
-
-.linhas {
-    gap: 1px;
-}
-
 .navLink {
+    display: block;
     background-color: #1D4ED8;
     border: 1px solid #243029;
     padding: 0;
@@ -55,6 +53,18 @@ html {
     text-decoration: none;
     font-size: 0.85rem;
     color: #94A399;
+    max-width: 125px;
+    border-radius: 10px;
+}
+
+.menuArrow {
+    background-color: #B8860B;
+    color: #EDF2EE;
+    max-width: 150px;
+    max-height: 30px;
+    margin: 0;
+    padding: 0;
+    font-size: 0.85rem;
     border-radius: 10px;
 }
 

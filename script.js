@@ -1,3 +1,6 @@
+const expandirMenu = document.querySelector(".menuArrow")
+
+const navLinks = document.querySelector(".navLinks")
 
 let botaoProximo = document.querySelector(".proximo")
 
@@ -7,10 +10,21 @@ const listaImagens = document.querySelectorAll("img")
 
 const tamanhoLista = listaImagens.length
 
+//Menu navbar
+
+expandirMenu.onclick = function mostrarOpcoes() {
+
+    if (navLinks.classList.contains("hidden")) {
+        navLinks.classList.remove("hidden")
+        navLink.classList.remove("hidden")
+    } else {
+        navLinks.classList.add("hidden")
+        navLink.classList.add("hidden")
+    }
+}
+
+
 let contador = 0
-
-console.log(tamanhoLista)
-
 botaoProximo.onclick = function passarSlide() {
     document.querySelector("img.active").classList.remove("active")
 
