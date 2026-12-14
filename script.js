@@ -13,11 +13,14 @@ const tamanhoLista = listaImagens.length
 //Menu navbar
 
 expandirMenu.onclick = function mostrarOpcoes() {
+    const seta = document.getElementById("menu-arrow")
 
     if (navLinks.classList.contains("hidden")) {
+        seta.textContent = ("CATEGORIAS ▲")
         navLinks.classList.remove("hidden")
         navLink.classList.remove("hidden")
     } else {
+        seta.textContent = ("CATEGORIAS ▼")
         navLinks.classList.add("hidden")
         navLink.classList.add("hidden")
     }
