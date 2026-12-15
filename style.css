@@ -13,8 +13,6 @@ body {
     background-color: #141B17;
 }
 
-
-
 main {
     background-color: #1D4ED8;
     height: auto;
@@ -30,9 +28,7 @@ main {
 .logoNome {
     display: flex;
     align-items: center;
-    font-size: 1rem;
     gap: 5px;
-    padding-bottom: 1px;
     padding: 5px;
 }
 
@@ -43,11 +39,17 @@ main {
 }
 
 .nome {
+    display: flex;
     background-color: #B8860B;
+    height: 34px;
     padding: 2.5px;
     border-radius: 10px;
     border: 2px solid #243029;
     color: #EDF2EE;
+}
+
+.nome h1 {
+    font-size: 1.2rem;
 }
 
 .navLink {
@@ -124,6 +126,34 @@ main {
     font-size: 0.8rem;
 }
 
+.boxes {
+    display: grid;
+    grid-template-columns: 100%;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.box p {
+    text-align: left;
+}
+
+.box {
+    background-color: darkolivegreen;
+    padding: 5px;
+    border: 2px solid #243029;
+    border-radius: 5px;
+    margin: 10px;
+    padding-top: 0;
+}
+
+.title {
+    background-color: #D49B1A;
+    margin-top: 0;
+    border-bottom-left-radius: 24px;
+    border-bottom-right-radius: 24px;
+}
+
 @media (min-width: 600px) {
     .navbar {
         background-color: #141B17;
@@ -138,6 +168,20 @@ main {
         border: 2px solid #243029;
     }
 
+    .nome {
+        display: flex;
+        background-color: #B8860B;
+        height: 40px;
+        padding: 2.5px;
+        border-radius: 10px;
+        border: 2px solid #243029;
+        color: #EDF2EE;
+    }
+
+    .nome h1 {
+        font-size: 1.5rem;
+    }
+
     .logoNome {
         display: flex;
         align-items: center;
@@ -146,6 +190,7 @@ main {
         padding-bottom: 1px;
         padding: 5px;
     }
+
 
     .menuArrow {
         background-color: #B8860B;
@@ -179,57 +224,71 @@ main {
 }
 
 
-    @media (min-width: 1900px) {
-        .navbar {
-            background-color: #141B17;
-            display: grid;
-            grid-template-columns: 6fr 1fr;
-            align-items: center;
-        }
+@media (min-width: 1900px) {
+    .navbar {
+        background-color: #141B17;
+        display: grid;
+        grid-template-columns: 6fr 1fr;
+        align-items: center;
+    }
 
-        .logo {
-            width: 85px;
-            border-radius: 50px;
-            border: 2px solid #243029;
-        }
+    .logo {
+        width: 85px;
+        border-radius: 50px;
+        border: 2px solid #243029;
+    }
 
-        .logoNome {
-            display: flex;
-            align-items: center;
-            font-size: 1.5rem;
-            gap: 5px;
-            padding-bottom: 1px;
-            padding: 5px;
-        }
+    .nome {
+        display: flex;
+        background-color: #B8860B;
+        height: 50px;
+        padding: 2.5px;
+        border-radius: 10px;
+        border: 2px solid #243029;
+        color: #EDF2EE;
+    }
 
-        .menuArrow {
-            background-color: #B8860B;
-            color: #EDF2EE;
-            max-width: 200px;
-            height: 25px;
-            margin: 0;
-            padding: 0;
-            font-size: 1rem;
-            border: 1px solid black;
-            border-radius: 10px;
+    .nome h1 {
+        font-size: 2cap;
+    }
 
-        }
+    .logoNome {
+        display: flex;
+        align-items: center;
+        font-size: 1.5rem;
+        gap: 5px;
+        padding-bottom: 1px;
+        padding: 5px;
+    }
 
-        .navLink {
-            display: block;
-            background-color: #1D4ED8;
-            border: 1px solid #243029;
-            padding: 0;
-            font-weight: bold;
-            text-decoration: none;
-            font-size: 1rem;
-            color: #94A399;
-            max-width: 175px;
-            border-radius: 10px;
-        }
-
-        .slider img {
-            width: 300px;
-        }
+    .menuArrow {
+        background-color: #B8860B;
+        color: #EDF2EE;
+        max-width: 200px;
+        height: 25px;
+        margin: 0;
+        padding: 0;
+        font-size: 1rem;
+        border: 1px solid black;
+        border-radius: 10px;
 
     }
+
+    .navLink {
+        display: block;
+        background-color: #1D4ED8;
+        border: 1px solid #243029;
+        padding: 0;
+        font-weight: bold;
+        text-decoration: none;
+        font-size: 1rem;
+        color: #94A399;
+        max-width: 175px;
+        border-radius: 10px;
+    }
+
+    .slider img {
+        width: 300px;
+    }
+
+}
